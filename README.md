@@ -25,4 +25,4 @@
 
 ### Связаться со мной
 * **Telegram:** [@Kirigumy](https://t.me)
-* **Почта:** Andrey.solkin@mail.ru
+* **Почта:** andrew.solkin@mail.ru
