@@ -23,6 +23,13 @@
 
 ---
 
+### Обучение и сертификаты
+
+* **Курс «Тестирование с нуля. Базовый курс тестировщика/QA» (Artsiom Rusau, Stepik)** — пройден **с отличием** (декабрь 2026).  
+  [Проверить сертификат на Stepik](https://stepik.org/cert/3416311)
+
+![Сертификат Stepik — Андрей Солкин](./certificate-stepik.png)
+
 ### Связаться со мной
 * **Telegram:** [@Kirigumy](https://t.me)
 * **Почта:** andrew.solkin@mail.ru
