@@ -31,7 +31,8 @@
 * **Ожидаемый результат:** Товар удаляется из корзины, счетчик корзины уменьшается, а кнопка возвращается в состояние «Add to cart».
 * **Скриншот:**  
   ![BUG-02](./screenshots_bag/bug-02.png)
-
+* **Лог ошибки в Chrome DevTools (Console):**  
+  ![DevTools Console](./screenshots_bag/devtools-console.png)
 ---
 
 ### BUG-03: Не срабатывает сортировка товаров в каталоге (Price low to high)
