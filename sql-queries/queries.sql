@@ -16,7 +16,7 @@ ORDER BY balance DESC;
 -- 2. Найти все неудачные переводы клиента с id = 505 на сумму больше 1000 рублей
 SELECT *
 FROM transactions
-WHERE user_id = 505
+WHERE client_id = 505
   AND status = 'FAILED'
   AND amount > 1000;
 
@@ -46,8 +46,8 @@ WHERE clients.city = 'Казань'
 
 
 -- 6. Найти всех клиентов из Йошкар-Олы, у которых еще не было ни одного перевода
-SELECT clients.full_name
-FROM clients
-LEFT JOIN transactions ON clients.id = transactions.client_id
-WHERE clients.city = 'Йошкар-Ола'
-  AND transactions.id IS NULL;
+SELECT clients.full_name 
+FROM clients 
+LEFT JOIN transactions ON clients.id = transactions.client_id 
+WHERE clients.city = 'Йошкар-Ола' 
+AND transactions.id IS NULL;
