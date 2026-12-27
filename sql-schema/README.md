@@ -34,7 +34,7 @@ WHERE card_type = 'DEBIT'
 GROUP BY client_id
 HAVING COUNT(*) > 2;
 ```
-![Результат запроса 3](sql_3.png)
+![Результат запроса 3](Sql_3.png)
 
 ---
 
@@ -46,7 +46,7 @@ WHERE status = 'SUCCESS'
 GROUP BY client_id
 HAVING COUNT(*) > 5;
 ```
-![Результат запроса 4](sql_4.png)
+![Результат запроса 4](Sql_4.png)
 
 ---
 
@@ -58,7 +58,7 @@ JOIN cards ON clients.id = cards.client_id
 WHERE clients.city = 'Казань'
   AND cards.balance = 0;
 ```
-![Результат запроса 5](sql_5.png)
+![Результат запроса 5](Sql_5.png)
 
 ---
 
@@ -70,4 +70,4 @@ LEFT JOIN transactions ON clients.id = transactions.client_id
 WHERE clients.city = 'Йошкар-Ола' 
   AND transactions.id IS NULL;
 ```
-![Результат запроса 6](sql_6.png)
+![Результат запроса 6](Sql_6.png)
